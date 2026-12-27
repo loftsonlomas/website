@@ -50,9 +50,9 @@
           "image": "https://loftsonlomas.com/og-image.jpg",
           "telephone": "+1-505-318-2790",
           "email": "info@loftsonlomas.com",
-          "petsAllowed": "Small dogs and cats welcome",
+          "petsAllowed": "One pet: a cat, or a dog up to 40 lb. $25/month plus a $100 non-refundable fee.",
           "smokingAllowed": false,
-          "numberOfAvailableAccommodationUnits": 0,
+          "numberOfAvailableAccommodationUnits": 1,
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "1020 Lomas Blvd NW",
@@ -72,6 +72,38 @@
             { "@type": "LocationFeatureSpecification", "name": "Video doorbell", "value": true },
             { "@type": "LocationFeatureSpecification", "name": "Fingerprint front door lock", "value": true }
           ]
+        },
+        {
+          "@type": "RealEstateListing",
+          "url": "https://loftsonlomas.com/#apartment4",
+          "name": "Apartment 4 — 750 sqft loft, downtown Albuquerque",
+          "description": "Upscale 750 sqft loft-style 1-bedroom, 1.5-bath apartment in downtown Albuquerque, fully remodeled in 2021. Available December 29, 2026. Sign a one-year lease by January 14, 2027 for $300 off the first month and 3 months of free internet.",
+          "datePosted": "2026-12-23",
+          "image": "https://loftsonlomas.com/og-image.jpg",
+          "mainEntity": {
+            "@type": "Apartment",
+            "name": "Apartment 4",
+            "containedInPlace": { "@id": "https://loftsonlomas.com/#complex" },
+            "numberOfBedrooms": 1,
+            "numberOfFullBathrooms": 1,
+            "numberOfPartialBathrooms": 1,
+            "floorSize": { "@type": "QuantitativeValue", "value": 750, "unitCode": "FTK" },
+            "petsAllowed": "One pet: a cat, or a dog up to 40 lb. $25/month plus a $100 non-refundable fee."
+          },
+          "offers": {
+            "@type": "Offer",
+            "availability": "https://schema.org/InStock",
+            "availabilityStarts": "2026-12-29",
+            "businessFunction": "https://schema.org/LeaseOut",
+            "price": 1349,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 1349,
+              "priceCurrency": "USD",
+              "unitCode": "MON"
+            }
+          }
         }
       ]
     }
@@ -98,7 +130,7 @@
 
       <div class="mx-auto w-11/12">
         <p class="mb-4">Fully remodeled in 2021 with upscale finishes and designed for comfort: high ceilings, exposed ductwork, granite countertops, tile bathroom, stainless steel appliances, in-unit washer/dryer, refrigerated air, video doorbell, and fingerprint front door lock.</p>
-        <p>Small dogs and cats welcome. No smoking indoors. Tenant pays gas and electric; landlord covers water.</p>
+        <p>One pet welcome (cat, or dog up to 40 lb) with prior written approval: $25/month plus a $100 non-refundable fee. No smoking indoors. Tenant pays gas and electric; landlord covers water.</p>
       </div>
 
 
@@ -111,7 +143,7 @@
           <b class="text-lg">Available Now:</b>
           <br>
           <span class="ml-4">
-            None currently available
+            <a href="#apartment4" class="text-red-600 underline">Apartment 4, 750sqft, $1,349</a>
           </span>
         </div>
         <div class="mt-4 md:mt-0">
@@ -130,7 +162,7 @@
 
       <!-- Common features -->
       <div class="my-5 mx-auto w-11/12">
-        <b>Application:</b> <a href="https://loftsonlomas.managebuilding.com/Resident/rental-application/new" target="_blank" class="text-blue-500 hover:underline">Apply here for $20</a> or apply on Zillow.
+        <b>Application:</b> <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-4-Albuquerque-NM-87102/2054344516_zpid/?view=public" target="_blank" class="text-blue-500 hover:underline">Apply for Apartment 4 on Zillow</a>
       </div>
 
       <hr class="w-11/12 h-1 bg-black border-none mx-auto">
@@ -158,6 +190,48 @@
            (+/- ~20 sqft): unit 5 = 991, unit 6 = 1,026, unit 7 = 777. Unit 7
            has no photos or section yet. "N% larger" claims below are computed
            against the site's implied ~658 sqft average Albuquerque 1-bedroom. -->
+      <!-- Apartment 4 is available, so it is shown first. Its text, price, and
+           offer follow its Zillow listing, and its photos are in Zillow's
+           order. When it rents: change the red badge to the gray "Not
+           Available" line, remove the special offer, put "None currently
+           available" back above, point the application link elsewhere, fix the
+           "Apartment 4 is available" wording under apartment 1, and in the
+           JSON-LD remove its RealEstateListing and set the unit count to 0.
+           The special offer ends January 14, 2027. -->
+      <hr class="w-11/12 h-1 bg-black border-none mx-auto my-8">
+      <section id="apartment4" class="my-8">
+
+        <p class="text-2xl font-bold text-red-600">Available Now!</p>
+
+        <h2 class="text-2xl font-bold">Apartment 4: Upscale 750 sqft, loft-style apartment in the heart of downtown</h2>
+        <p class="text-xl">1 bedroom, 1.5 bathrooms. Move in from December 29, 2026.</p>
+        <p class="my-4"><b class="text-red-600">Special offer:</b> sign a one-year lease by January 14, 2027 and take $300 off your first month, plus 3 months of free internet ($25/month after that, if desired).</p>
+        <p class="my-4">Fully remodeled in 2021. High ceilings and exposed ductwork give this 750 sqft genuine loft character, with modern finishes throughout: granite counters, stainless appliances, tile bath, wood-look plank floors, walk-in closet, and in-unit washer/dryer. Smart home features: video doorbell, fingerprint entry lock, and smart thermostat. Refrigerated air and central heating.</p>
+        <p class="my-4">Walk to the grocery store across the street, restaurants, the courthouses, Old Town, and the Sawmill District (Walk Score 82, Bike Score 87). Two off-street parking spaces included, plus additional parking for guests.</p>
+        <p class="my-4">
+          <b>$1,349/month, $1,000 security deposit</b>
+          <br>One pet (cat, or dog up to 40 lb): $25/month plus a $100 non-refundable fee, with prior written approval.
+          <br>One-year lease, then month-to-month. Non-smoking.
+          <br>Owner pays water/trash; tenant pays gas and electricity.
+        </p>
+        <p class="my-4"><b>View 3D Tour, book a tour, or apply on <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-4-Albuquerque-NM-87102/2054344516_zpid/?view=public" class="text-blue-500 hover:underline">Zillow.com</a></b>
+        </p>
+        <div class="flex items-start" style="flex-wrap: wrap">
+          <img src="unit4/01-living-room-to-entrance.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Living room, looking toward the front door and windows">
+          <img src="unit4/02-living-room-windows.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Living room windows">
+          <img src="unit4/03-living-room-to-kitchen.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Living room, looking toward the kitchen and half bathroom">
+          <img src="unit4/04-kitchen.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Kitchen with granite counters and stainless appliances">
+          <img src="unit4/05-entrance-to-living-room.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Living room seen from the front door">
+          <img src="unit4/06-kitchen-island-and-laundry.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Kitchen island, with the laundry closet and bedroom door behind it">
+          <img src="unit4/07-bedroom-to-bathroom-and-closet.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Bedroom, looking toward the full bathroom, kitchen, and walk-in closet">
+          <img src="unit4/08-bedroom-to-back-door.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Bedroom, looking toward the window and back door">
+          <img src="unit4/09-bedroom-to-living-room.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Bedroom, looking toward the living room and walk-in closet">
+          <img src="unit4/10-walk-in-closet.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Walk-in closet">
+          <img src="unit4/11-half-bathroom.webp" width="675" height="1200" loading="lazy" decoding="async" class="w-1/4 h-auto" alt="Half bathroom">
+          <img src="unit4/12-laundry-closet.webp" width="1200" height="675" loading="lazy" decoding="async" class="w-1/2 h-auto" alt="Laundry closet with stacked washer and dryer">
+        </div>
+      </section>
+
       <!-- Apartment 1 is shown as a representative unit; it is not currently
            available. To list it as available: change the badge below back to
            the red "Available Now!" line, add the unit to "Available Now" above,
@@ -170,10 +244,11 @@
         <p class="text-xl font-bold text-gray-500">Not Available</p>
 
         <h2 class="text-2xl font-bold">Apartment 1: Roomy 750 sqft, upscale, lofts-style downtown apartment, with lots of natural light</h2>
-        <p class="text-xl">1 bedroom, 1.5 bathrooms. No units are available right now &mdash; <a href="mailto:info@loftsonlomas.com" class="text-blue-500 hover:underline">email</a> or <a href="tel:5053182790" class="text-blue-500 hover:underline">call 505-318-2790</a> to hear about upcoming openings.</p>
+        <p class="text-xl">1 bedroom, 1.5 bathrooms. This unit is not available right now, but <a href="#apartment4" class="text-blue-500 hover:underline">Apartment 4</a>, also 750 sqft, is. <a href="mailto:info@loftsonlomas.com" class="text-blue-500 hover:underline">Email</a> or <a href="tel:5053182790" class="text-blue-500 hover:underline">call 505-318-2790</a> to hear about upcoming openings.</p>
         <p class="my-4">14% larger than average Albuquerque 1-bedroom apartments. 4 windows in the living room/dining room, plus one in the bedroom. Modern loft-style apartment located in the heart of downtown, just steps from restaurants, courthouses, Old Town (15 min walk), and the grocery store (across the street). Excellent walk and bike scores, plus quick access to I-40 and I-25. Ample off-street parking available for guests and clients. Walk-in closet.</p>
         <p class="my-4">
-          <b>$1,349/month, $1,000 security deposit, $20/month per pet, $300 per pet security deposit</b>
+          <b>$1,349/month, $1,000 security deposit</b>
+          <br>One pet (cat, or dog up to 40 lb): $25/month plus a $100 non-refundable fee.
           <br>Owner pays water/trash; tenant pays gas and electricity.
         </p>
         <p class="my-4"><b>View photos and 3D Tour on <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-UNIT-1-Albuquerque-NM-87102/402597346_zpid/?view=public" class="text-blue-500 hover:underline">Zillow.com</a></b>
@@ -203,10 +278,11 @@
         <p class="text-xl font-bold text-gray-500">Not Available</p>
 
         <h2 class="text-2xl font-bold">Apartment 3: Roomy 750 sqft, upscale, lofts-style downtown apartment</h2>
-        <p class="text-xl">1 bedroom, 1.5 bathrooms. No units are available right now &mdash; <a href="mailto:info@loftsonlomas.com" class="text-blue-500 hover:underline">email</a> or <a href="tel:5053182790" class="text-blue-500 hover:underline">call 505-318-2790</a> to hear about upcoming openings. Photos below show a representative unit.</p>
+        <p class="text-xl">1 bedroom, 1.5 bathrooms. This unit is not available right now, but <a href="#apartment4" class="text-blue-500 hover:underline">Apartment 4</a>, also 750 sqft, is. <a href="mailto:info@loftsonlomas.com" class="text-blue-500 hover:underline">Email</a> or <a href="tel:5053182790" class="text-blue-500 hover:underline">call 505-318-2790</a> to hear about upcoming openings. Photos below show a representative unit.</p>
         <p class="my-4">14% larger than average Albuquerque 1-bedroom apartments. Modern loft-style apartment located in the heart of downtown, just steps from restaurants, courthouses, Old Town (15 min walk), and the grocery store (across the street). Excellent walk and bike scores, plus quick access to I-40 and I-25. Ample off-street parking available for guests and clients. Walk-in closet.</p>
         <p class="my-4">
-          <b>$1,349/month, $1,000 security deposit, $20/month per pet, $300 per pet security deposit</b>
+          <b>$1,349/month, $1,000 security deposit</b>
+          <br>One pet (cat, or dog up to 40 lb): $25/month plus a $100 non-refundable fee.
           <br>Owner pays water/trash; tenant pays gas and electricity.
         </p>
         <p class="my-4"><b>View more photos and 3D Tour on <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-3-Albuquerque-NM-87102/2059755897_zpid/?view=public" class="text-blue-500 hover:underline">Zillow.com</a></b>
@@ -241,7 +317,8 @@
         <p class="text-xl">1 bedroom, 1.5 bathrooms.</p>
         <p class="my-4">51% larger than average Albuquerque 1-bedroom apartments. Modern loft-style apartment located in the heart of downtown, just steps from restaurants, courthouses, Old Town (15 min walk), and the grocery store (across the street). Excellent walk and bike scores, plus quick access to I-40 and I-25. Dedicated parking lot for you and your guests.</p>
         <p class="my-4">
-          <b>$1,475/month, $1,000 security deposit, $20/month per pet, $300 per pet security deposit</b>
+          <b>$1,475/month, $1,000 security deposit</b>
+          <br>One pet (cat, or dog up to 40 lb): $25/month plus a $100 non-refundable fee.
           <br>Owner pays water/trash; tenant pays gas and electricity.
         </p>
         <p class="my-4"><b>View more <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-5-Albuquerque-NM-87102/2059613888_zpid/?view=public" class="text-blue-500 hover:underline">photos</a> and <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-5-Albuquerque-NM-87102/2059613888_zpid/?view=public&mmlb=t,0" class="text-blue-500 hover:underline">3-D Tour</a> on Zillow.com</b>
@@ -267,7 +344,8 @@
         <p class="text-xl">1 bedroom, 1.5 bathrooms.</p>
         <p class="my-4">56% larger than average Albuquerque 1-bedroom apartments. Modern loft-style apartment located in the heart of downtown, just steps from restaurants, courthouses, Old Town (15 min walk), and the grocery store (across the street). Excellent walk and bike scores, plus quick access to I-40 and I-25. Dedicated parking lot for you and your guests.</p>
         <p class="my-4">
-          <b>$1,475/month, $1,000 security deposit, $20/month per pet, $300 per pet security deposit</b>
+          <b>$1,475/month, $1,000 security deposit</b>
+          <br>One pet (cat, or dog up to 40 lb): $25/month plus a $100 non-refundable fee.
           <br>Owner pays water/trash; tenant pays gas and electricity.
         </p>
         <p class="my-4"><b>View more photos and  <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-6-Albuquerque-NM-87102/450601898_zpid/?view=public&mmlb=t,0" class="text-blue-500 hover:underline">3-D Tour</a> on <a href="https://www.zillow.com/homedetails/1020-Lomas-Blvd-NW-SUITE-6-Albuquerque-NM-87102/450601898_zpid/?view=public" class="text-blue-500 hover:underline">Zillow.com</a></b>
